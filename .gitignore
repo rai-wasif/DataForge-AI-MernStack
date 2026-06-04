@@ -1,0 +1,26 @@
+node_modules/
+dist/
+build/
+.env
+**/.env
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+mlruns/
+
+storage/uploads/*
+storage/models/*
+storage/reports/*
+storage/exports/*
+storage/jobs/*
+!storage/uploads/.gitkeep
+!storage/models/.gitkeep
+!storage/reports/.gitkeep
+!storage/exports/.gitkeep
+!storage/jobs/.gitkeep
+
+sample-data/Screenshot 2026-06-04 163825.png

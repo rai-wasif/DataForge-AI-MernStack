@@ -1,0 +1,31 @@
+customer_id,tenure,monthly_charges,total_charges,contract_type,support_tickets,payment_method,has_internet_service,churn
+C001,2,76.4,152.8,Month-to-month,5,Electronic check,Yes,Yes
+C002,36,61.2,2203.2,One year,1,Credit card,Yes,No
+C003,9,88.1,792.9,Month-to-month,4,Electronic check,Yes,Yes
+C004,58,44.9,2604.2,Two year,0,Bank transfer,No,No
+C005,14,92.7,1297.8,Month-to-month,3,Electronic check,Yes,Yes
+C006,41,68.3,2800.3,One year,1,Credit card,Yes,No
+C007,5,71.8,359.0,Month-to-month,6,Electronic check,Yes,Yes
+C008,64,53.4,3417.6,Two year,0,Bank transfer,Yes,No
+C009,22,79.6,1751.2,One year,2,Mailed check,Yes,No
+C010,3,85.5,256.5,Month-to-month,5,Electronic check,Yes,Yes
+C011,47,49.8,2340.6,Two year,0,Credit card,No,No
+C012,18,94.2,1695.6,Month-to-month,4,Electronic check,Yes,Yes
+C013,29,66.7,1934.3,One year,1,Bank transfer,Yes,No
+C014,7,81.6,571.2,Month-to-month,3,Electronic check,Yes,Yes
+C015,52,59.1,3073.2,Two year,0,Credit card,Yes,No
+C016,11,73.3,806.3,Month-to-month,4,Mailed check,Yes,Yes
+C017,33,57.9,1910.7,One year,1,Bank transfer,No,No
+C018,6,89.4,536.4,Month-to-month,5,Electronic check,Yes,Yes
+C019,60,47.5,2850.0,Two year,0,Credit card,No,No
+C020,24,74.8,1795.2,One year,2,Mailed check,Yes,No
+C021,4,91.3,365.2,Month-to-month,6,Electronic check,Yes,Yes
+C022,45,63.5,2857.5,One year,1,Credit card,Yes,No
+C023,16,86.2,1379.2,Month-to-month,3,Electronic check,Yes,Yes
+C024,55,52.1,2865.5,Two year,0,Bank transfer,No,No
+C025,12,82.7,992.4,Month-to-month,4,Mailed check,Yes,Yes
+C026,39,69.2,2698.8,One year,1,Credit card,Yes,No
+C027,8,90.5,724.0,Month-to-month,5,Electronic check,Yes,Yes
+C028,67,46.4,3108.8,Two year,0,Bank transfer,No,No
+C029,21,72.6,1524.6,One year,2,Credit card,Yes,No
+C030,10,84.8,848.0,Month-to-month,4,Electronic check,Yes,Yes
