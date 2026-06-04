@@ -224,3 +224,7 @@ Only `.gitkeep` placeholders are committed. Generated datasets, models, reports,
 ## License
 
 This project is licensed under the terms included in the repository license file.
+
+## Author
+
+Muhammad Wasif Yaseen
